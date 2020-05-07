@@ -9,6 +9,9 @@ Understanding More About Privacy In The Form of Q&A
 Present this like this article (https://pydataiq.com/federated-learning-interview-questions/)
 
 - What is privacy?
+Privacy Breach
+A privacy mechanism M(D) that allows an unauthorized party to learn sensitive information about
+any individual Alice in D,which could not have learnt without access to M(D) if Alice was not in the dataset. 
 
 - How would you explain differential privacy to a non-technical audience?
 

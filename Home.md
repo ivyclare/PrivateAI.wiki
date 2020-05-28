@@ -2,7 +2,6 @@ Welcome to the PrivateAI wiki!
 
 Revision Questions for Differential Privacy
 
-
 Understanding More About Privacy In The Form of Q&A
 
 
@@ -69,5 +68,4 @@ In Laplacian noise, delta is always set to zero unlike Gaussian noise. These are
 
 - What is the importance of the PATE Analysis and how does the core assumption of PATE Analysis helps ensure the integrity of the data ?
 
-- How can we apply the concepts of t
 
